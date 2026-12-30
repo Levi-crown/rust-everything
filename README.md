@@ -1,4 +1,4 @@
-# Oxidize Everything
+# Rust Everything
 
 151 apps and tools written in Rust, and what each one can replace. Find the app you use now, then try the Rust one.
 
